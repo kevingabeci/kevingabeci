@@ -11,7 +11,7 @@
 
 # Hey, I'm Kevin Gabeci
 
-**Software Engineer** focused on backend systems and full-stack development, mostly in Python and Django with React and TypeScript on the front. Started with a C# desktop app, now building AI platforms, payment infrastructure and my own SaaS products. Strong backend foundation with an eye for clean design.
+**Software Engineer** focused on backend systems and full-stack development, mostly in Python and Django with React and TypeScript on the front. Started with a C# desktop app, now building AI systems, payment infrastructure and my own products. Strong backend foundation with an eye for clean design.
 
 ## Right Now
 
@@ -32,40 +32,55 @@ My own AI operating system, and the thing I use every single day. It works along
 - keeps an eye on my sites and products
 - coordinates the AI agents that code and research with me
 
-It's private, and it runs on my own server.
+It's private, and it runs on my own server. I use it through **Brain Terminal**, the Mac app I built to run Brain OS and every AI agent from one window. It is real [Ghostty](https://ghostty.org), built from source, with everything I was missing added on top:
+
+- **Every agent side by side.** Claude, Codex and Grok, each in its own tab or split, opened with one line: `spawn claude codex grok "task"`
+- **Agents that talk to each other.** One can read what another is doing and send it a message
+- **Sessions that refuse to die.** Close the app, crash it or let the Mac sleep: the work keeps running and comes back where it was
+- **Every machine in one place.** Open a terminal on my second Mac, pull a running chat over from it, and see my server's health
+- **My iPhone, live, inside the terminal.** I can tap and swipe it from there
+- **Search by meaning.** It finds anything ever said in any chat, even when I forgot the exact words
+- **Mission control.** Every scheduled job on every machine, what each product earned, and how full each AI plan is
 
 ## Products
 
-| | |
-|---|---|
-| **[Tool Index](https://toolindex.net)** | A SaaS and AI tool directory with paid listings and reviews. SvelteKit, PostgreSQL and Meilisearch on my own K3s cluster. |
-| **[Postdex](https://postdex.io)** | A marketplace for human-made articles built to rank. |
-| **[Apatero Studio](https://apatero.com)** | An AI generation platform for images, video, audio and 3D. 61+ models including custom LoRAs and ComfyUI workflows, token-based pricing and a custom USDT payment system. |
-| **Slop Stop** | A Chrome extension that hides AI Overviews, the AI Mode tab and on-page AI clutter on Google, Bing, DuckDuckGo and Brave. |
+<table>
+  <tr>
+    <td><strong><a href="https://toolindex.net">Tool Index</a></strong></td>
+    <td>A SaaS and AI tool directory with paid listings and reviews. SvelteKit, PostgreSQL and Meilisearch on my own K3s cluster.</td>
+  </tr>
+</table>
 
 ## Creative Work
 
-| | |
-|---|---|
-| **[MishMash and KRAEL](https://www.youtube.com/@worldofmishmash)** | My music projects. Lofi love songs and high-energy tracks, with beat-synced music videos made by my own AI pipeline. |
-| **[Books](https://books.kevingabeci.com)** | Dark fantasy, detective thrillers and sci-fi standalones. |
+<table>
+  <tr>
+    <td><strong><a href="https://www.youtube.com/@worldofmishmash">MishMash and KRAEL</a></strong></td>
+    <td>My music projects. Lofi love songs and high-energy tracks, with beat-synced music videos made by my own AI pipeline.</td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://books.kevingabeci.com">Books</a></strong></td>
+    <td>Dark fantasy, detective thrillers and sci-fi standalones.</td>
+  </tr>
+</table>
 
 ## Passion Projects
 
 I make games for fun.
 
-| | | |
-|---|---|---|
-| **[0 Seconds Left](https://games.kevingabeci.com/games/zero-seconds-left)** | Hold a wall of failing reactor systems away from zero for seven nights. | ![Released](https://img.shields.io/badge/released-7c3aed?style=flat-square) |
-| **[World 11](https://games.kevingabeci.com/games/world-11)** | Draft real football legends from every era and chase the World Cup. | ![Playable](https://img.shields.io/badge/playable%20beta-8b5cf6?style=flat-square) |
-| **[Orchard Deck](https://games.kevingabeci.com/games/orchard-deck)** | A cozy card-collection game about a line of apple folk. | ![Playable](https://img.shields.io/badge/playable%20beta-8b5cf6?style=flat-square) |
-| **Cauldron** | A wicked little merge roguelike. Drop, fuse and brew without boiling over. | ![Coming soon](https://img.shields.io/badge/coming%20soon-a78bfa?style=flat-square) |
+<table>
+  <tr>
+    <td><strong>Cauldron</strong></td>
+    <td>A wicked little merge roguelike. Drop, fuse and brew without boiling over.</td>
+    <td><img src="https://img.shields.io/badge/coming%20soon-a78bfa?style=flat-square" alt="Coming soon" /></td>
+  </tr>
+</table>
 
 ## Tech Stack
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,django,go,cs,typescript,react,astro,postgres,docker&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=python,django,go,cs,typescript,react,svelte,swift,postgres,redis,docker,kubernetes&perline=12&theme=dark" />
   </a>
 </p>
 
@@ -91,14 +106,36 @@ More on [Medium](https://medium.com/@kgabeci).
 
 ## Latest Videos
 
-The first videos are on the way. Subscribe to [Kevin Gabeci Labs](https://www.youtube.com/@kevingabecilabs) to catch them.
+- [Germany's Citizenship Test Is the Easy Part](https://www.youtube.com/watch?v=Ar0S7KGcNAw)
+- [How to Find AI Tools That Don't Suck](https://www.youtube.com/watch?v=kV2azKPnHh0)
+- [What 1,000 Hours of Claude Code Did to My Development](https://www.youtube.com/watch?v=kU47Rmk7G2Q)
+
+All of them are on [Kevin Gabeci Labs](https://www.youtube.com/@kevingabecilabs).
 
 ## Open Source
 
-| | | |
-|---|---|---|
-| **[stardewCN](https://github.com/kevingabeci/stardewCN)** | Stardew Valley themed UI components for React. 38 pixel-perfect, accessible components. [Live demo](https://kevingabeci.com/stardewcn) | ![Stars](https://img.shields.io/github/stars/kevingabeci/stardewCN?style=flat-square&color=7c3aed) |
-| **[astro-seo-blog-template](https://github.com/kevingabeci/astro-seo-blog-template)** | An SEO-optimized Astro blog template that scores 100 on every Lighthouse metric. Multilingual, git-based CMS, no database. [Live demo](https://astroseoblog.com) | ![Stars](https://img.shields.io/github/stars/kevingabeci/astro-seo-blog-template?style=flat-square&color=7c3aed) |
+<table>
+  <tr>
+    <td><strong><a href="https://github.com/kevingabeci/ComfyUI-AWESOME-Workflows">ComfyUI-AWESOME-Workflows</a></strong></td>
+    <td>Free, ready to use ComfyUI workflows.</td>
+    <td><img src="https://img.shields.io/github/stars/kevingabeci/ComfyUI-AWESOME-Workflows?style=flat-square&amp;color=7c3aed" alt="Stars" /></td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://github.com/kevingabeci/launch-directories">launch-directories</a></strong></td>
+    <td>337 launch sites and directories, with price and link type, as CSV and JSON.</td>
+    <td><img src="https://img.shields.io/github/stars/kevingabeci/launch-directories?style=flat-square&amp;color=7c3aed" alt="Stars" /></td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://github.com/kevingabeci/stardewCN">stardewCN</a></strong></td>
+    <td>Stardew Valley themed UI components for React. 38 pixel-perfect, accessible components. <a href="https://kevingabeci.com/stardewcn">Live demo</a></td>
+    <td><img src="https://img.shields.io/github/stars/kevingabeci/stardewCN?style=flat-square&amp;color=7c3aed" alt="Stars" /></td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://github.com/kevingabeci/astro-seo-blog-template">astro-seo-blog-template</a></strong></td>
+    <td>An SEO-optimized Astro blog template that scores 100 on every Lighthouse metric. Multilingual, git-based CMS, no database. <a href="https://astroseoblog.com">Live demo</a></td>
+    <td><img src="https://img.shields.io/github/stars/kevingabeci/astro-seo-blog-template?style=flat-square&amp;color=7c3aed" alt="Stars" /></td>
+  </tr>
+</table>
 
 ## Contributions
 
