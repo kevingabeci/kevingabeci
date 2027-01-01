@@ -95,11 +95,11 @@ claude mcp add --transport http kevin https://kevingabeci.com/api/mcp
 ## Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [My App and the US Government Both Say 197 Countries. We Disagree on Which Ones.](https://medium.com/futura-creative/my-app-and-the-us-government-both-say-197-countries-we-disagree-on-which-ones-b5a53dc65751?source=rss-eafd2a4eaa8d------2)
+- [Ten Countries Makes You Well Traveled in America. In Sweden You’re Average.](https://medium.com/futura-creative/ten-countries-makes-you-well-traveled-in-america-in-sweden-youre-average-bfd6dff2ffd7?source=rss-eafd2a4eaa8d------2)
 - [Every Test Passed and It Was Still Broken](https://medium.com/futura-creative/every-test-passed-and-it-was-still-broken-8e7090ed67f6?source=rss-eafd2a4eaa8d------2)
 - [I Can’t Prove AI Made Me a Better Developer](https://medium.com/futura-creative/i-cant-prove-ai-made-me-a-better-developer-6269ab6051d1?source=rss-eafd2a4eaa8d------2)
 - [A Thousand Hours of AI Coding Didn’t Make Me Type Faster](https://medium.com/futura-creative/a-thousand-hours-of-ai-coding-didnt-make-me-type-faster-9d31f2f7315e?source=rss-eafd2a4eaa8d------2)
-- [The Scariest File on Your Laptop Is the Model You Downloaded Last Week](https://medium.com/futura-creative/the-scariest-file-on-your-laptop-is-the-model-you-downloaded-last-week-6faeddeb34b1?source=rss-eafd2a4eaa8d------2)
-- [Exact-Match Domains Didn’t Make Anyone 7 Figures in 10 Days](https://medium.com/the-interception/exact-match-domains-didnt-make-anyone-7-figures-in-10-days-5af1c31b051c?source=rss-eafd2a4eaa8d------2)
 <!-- BLOG-POST-LIST:END -->
 
 More on [Medium](https://medium.com/@kgabeci).
